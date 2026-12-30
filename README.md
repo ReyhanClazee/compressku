@@ -1,3 +1,5 @@
+<div align="center">
+
 # Compressku
 
 Kompres foto, video, dan audio secara massal langsung dari terminal —
@@ -5,11 +7,9 @@ lokal di perangkat sendiri, tanpa upload ke mana pun. File asli tidak
 pernah ditimpa; hasil masuk folder keluaran, dan file yang sudah kecil
 dilewati.
 
-![Python 3.11+](https://img.shields.io/badge/Python-3.11%2B-3776AB?logo=python&logoColor=white)
-![Pillow](https://img.shields.io/badge/Pillow-foto-6E4C9F)
-![FFmpeg](https://img.shields.io/badge/FFmpeg-video%20%26%20audio-007808?logo=ffmpeg&logoColor=white)
-![CLI](https://img.shields.io/badge/CLI-terminal-1F2937)
-![Lisensi MIT](https://img.shields.io/badge/Lisensi-MIT-2EA44F)
+![Python 3.11+](https://img.shields.io/badge/Python-3.11%2B-3776AB?logo=python&logoColor=white) ![Pillow](https://img.shields.io/badge/Pillow-foto-6E4C9F) ![FFmpeg](https://img.shields.io/badge/FFmpeg-video%20%26%20audio-007808?logo=ffmpeg&logoColor=white) ![CLI](https://img.shields.io/badge/CLI-terminal-1F2937) ![Lisensi MIT](https://img.shields.io/badge/Lisensi-MIT-2EA44F)
+
+</div>
 
 ## Fitur
 
