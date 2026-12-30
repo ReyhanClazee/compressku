@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "compressku"
+version = "0.5.0"
+description = "Kompres media massal lokal dari terminal, tanpa upload"
+requires-python = ">=3.11"
+dependencies = ["Pillow>=10"]
+
+[project.optional-dependencies]
+tes = ["pytest"]
+
+[project.scripts]
+compressku = "compressku.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["compressku*"]
